@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <!-- CUSTOMIZATION AND ADJUSTMENT: Change the browser tab title here. -->
+    <title>[Game Title] - Endless Runner</title>
+
+    <!-- CUSTOMIZATION AND ADJUSTMENT: Change the Open Graph title, description, and public URL placeholders here. -->
+    <meta property="og:title" content="[Game Title]" />
+    <meta property="og:description" content="Help [Main Character] dodge [Obstacle 1] and [Obstacle 2] in this [Game Theme] endless runner!" />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://your-public-game-url.com" />
+    <meta property="og:image" content="https://your-public-game-url.com" />
+
+    <link rel="stylesheet" href="src/style.css" />
+</head>
+<body>
+<main class="game-container">
+    <header class="game-header">
+        <!-- CUSTOMIZATION AND ADJUSTMENT: Change the main displayed game title here. -->
+        <h1 id="gameTitle">[Game Title]</h1>
+
+        <!-- CUSTOMIZATION AND ADJUSTMENT: Change the game description here. -->
+        <p id="gameDescription">
+            Run through the [Game Theme] world as [Main Character]! Leap over [Obstacle 1] and [Obstacle 2] to set a new record.
+        </p>
+    </header>
+
+    <section class="hud" aria-label="Game Scoreboard">
+        <div class="score-box">
+            <span>Score:</span>
+            <strong id="scoreDisplay">0</strong>
+        </div>
+        <div class="score-box">
+            <span>High Score:</span>
+            <strong id="highScoreDisplay">0</strong>
+        </div>
+    </section>
+
+    <section class="canvas-wrapper">
+        <canvas id="gameCanvas" width="960" height="450">
+            Your browser does not support the HTML5 Canvas element.
+        </canvas>
+
+        <div id="gameOverlay" class="game-overlay">
+            <div class="overlay-content">
+                <!-- CUSTOMIZATION AND ADJUSTMENT: Change the initial overlay / Game Over heading here. -->
+                <h2 id="overlayTitle">Ready to Run?</h2>
+
+                <!-- CUSTOMIZATION AND ADJUSTMENT: Change the initial overlay / Game Over message here. -->
+                <p id="overlayMessage">Dodge obstacles and survive as long as you can!</p>
+
+                <!-- CUSTOMIZATION AND ADJUSTMENT: Change the Start and Restart button text inside data-start-text, data-restart-text, and the button label below. -->
+                <button
+                        id="startButton"
+                        type="button"
+                        data-start-text="Start Game"
+                        data-restart-text="Restart Game"
+                >
+                    Start Game
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <footer class="game-footer">
+        <!-- CUSTOMIZATION AND ADJUSTMENT: Change the gameplay instructions here. -->
+        <p id="gameInstructions">
+            <strong>How to Play:</strong> Press <strong>Space</strong>, <strong>Up Arrow</strong>, <strong>Click</strong>, or <strong>Tap</strong> to jump.
+        </p>
+
+        <p id="assetStatus" class="asset-status" aria-live="polite">
+            Graphics Mode: Canvas Shapes Ready
+        </p>
+    </footer>
+</main>
+
+<script type="module" src="/src/script.ts"></script>
+</body>
+</html>
