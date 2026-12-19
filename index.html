@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <!-- CUSTOMIZATION AND ADJUSTMENT: Change the browser tab title here. -->
+    <title>Di Me Adik - Endless Runner</title>
+
+    <!-- CUSTOMIZATION AND ADJUSTMENT: Change the Open Graph title, description, and placeholder URLs here. -->
+    <meta property="og:title" content="Di Me Adik - Endless Runner" />
+    <meta property="og:description" content="Help Rhastaman dash through the city streets, dodge police barricades and traffic cones, and escape the chase!" />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://example.com" />
+    <meta property="og:image" content="https://example.com" />
+
+  <script type="module" crossorigin src="./script.js"></script>
+  <link rel="stylesheet" crossorigin href="./style.css">
+</head>
+<body>
+<main class="game-wrapper">
+    <header class="game-header">
+        <!-- CUSTOMIZATION AND ADJUSTMENT: Change the main displayed game title here. -->
+        <h1 id="gameTitle">Di Me Adik</h1>
+
+        <!-- CUSTOMIZATION AND ADJUSTMENT: Change the game description here. -->
+        <p id="gameDescription">
+            Run through the city streets as Rhastaman! Dodge police barricades and traffic cones while trippy mind-meld visuals fill the skyline.
+        </p>
+    </header>
+
+    <section class="scoreboard" aria-label="Game Scores">
+        <div class="score-box">
+            <span>Score:</span>
+            <strong id="scoreDisplay">0</strong>
+        </div>
+        <div class="score-box">
+            <span>High Score:</span>
+            <strong id="highScoreDisplay">0</strong>
+        </div>
+    </section>
+
+    <section class="canvas-container">
+        <canvas id="gameCanvas" width="960" height="450">
+            Your browser does not support the HTML5 Canvas element.
+        </canvas>
+
+        <div id="gameOverlay" class="game-overlay">
+            <div class="overlay-content">
+                <!-- CUSTOMIZATION AND ADJUSTMENT: Change the initial overlay heading (also used as the Game Over heading) here. -->
+                <h2 id="overlayTitle" data-gameover-title="Busted! Game Over">Di Me Adik</h2>
+
+                <!-- CUSTOMIZATION AND ADJUSTMENT: Change the initial overlay message (also used as the Game Over message) here. -->
+                <p id="overlayMessage" data-gameover-message="You hit an obstacle and the cops caught up! Try again to beat your high score.">
+                    Help Rhastaman outrun the police! Jump over barricades and traffic cones to survive.
+                </p>
+
+                <!-- CUSTOMIZATION AND ADJUSTMENT: Change the Start button text and Restart button text inside the data attributes and button label here. -->
+                <button
+                        id="startButton"
+                        type="button"
+                        data-start-text="Start Run"
+                        data-restart-text="Run Again"
+                >
+                    Start Run
+                </button>
+
+                <p id="assetStatus" class="asset-status">Ready to run!</p>
+            </div>
+        </div>
+    </section>
+
+    <footer class="game-footer">
+        <!-- CUSTOMIZATION AND ADJUSTMENT: Change the gameplay instructions here. -->
+        <p id="gameInstructions">
+            <strong>How to Play:</strong> Press <strong>Space</strong>, <strong>Arrow Up</strong>, <strong>Click</strong>, or <strong>Tap</strong> the screen to jump over Police Barricades and Traffic Cones.
+        </p>
+    </footer>
+</main>
+
+</body>
+</html>
